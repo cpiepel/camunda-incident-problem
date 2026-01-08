@@ -1,0 +1,10 @@
+camunda.bpm:
+  admin-user:
+    id: demo
+    password: demo
+    firstName: Demo
+  filter:
+    create: All tasks
+  history-level: audit
+  job-execution:
+    enabled: true
